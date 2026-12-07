@@ -14,6 +14,10 @@ from conversion import (
 )
 
 TIERS = [('Part', 99, 'Deelname'), ('T7', 7, 'Top 7'), ('T5', 5, 'Top 5'), ('T3', 3, 'Medaille')]
+FLOW_GROUP_ORDER = [
+    '1e', '2e', '3e', 'Podium', '5e', '7e', 'Top 8', 'Deelname',
+    'Geen podium', 'Geen top 8', 'Geen eerdere deelname', 'Geen latere deelname',
+]
 NAMES = {
     'World Cadet Championships': 'WK Cadetten',
     'European Judo Championships Cadets': 'EK Cadetten',
@@ -315,11 +319,24 @@ def generate_conversion_sankey(df, selected_A, selected_B, gender='All', weight_
         tables[direction] = pairs
         flows = pairs.groupby(['A_Group', 'B_Group'], observed=True).agg(
             Count=('Athlete', 'size'), Avg_Time=('Conversion_Time', 'mean')).reset_index()
-        a_groups = sorted(flows['A_Group'].unique())
-        b_groups = sorted(flows['B_Group'].unique())
+        order = {group: i for i, group in enumerate(FLOW_GROUP_ORDER)}
+        a_groups = sorted(flows['A_Group'].unique(), key=lambda g: (order.get(g, 50), g))
+        b_groups = sorted(flows['B_Group'].unique(), key=lambda g: (order.get(g, 50), g))
         nodes = [('A', g) for g in a_groups] + [('B', g) for g in b_groups]
         volumes_a = flows.groupby('A_Group')['Count'].sum()
         volumes_b = flows.groupby('B_Group')['Count'].sum()
+        # Zet de knopen op vaste hoogtes: Plotly mag de prestatievolgorde niet
+        # automatisch wijzigen om kruisende verbindingen te verminderen.
+        node_x, node_y = [], []
+        for side, groups, volumes in [('A', a_groups, volumes_a), ('B', b_groups, volumes_b)]:
+            gap = 22 / 500  # node.pad / plothoogte (850 - 180 - 170)
+            available = 1 - gap * max(0, len(groups) - 1)
+            top = 0
+            for group in groups:
+                height = available * volumes[group] / volumes.sum()
+                node_x.append(0.01 if side == 'A' else 0.99)
+                node_y.append(top + height / 2)
+                top += height + gap
         denominator = volumes_a if direction == 'conversion' else volumes_b
         custom = []
         for row in flows.itertuples():
@@ -331,8 +348,10 @@ def generate_conversion_sankey(df, selected_A, selected_B, gender='All', weight_
                 return f'rgba(170,170,170,{alpha})'
             return f'rgba(255,102,0,{alpha})'
         fig = go.Figure(go.Sankey(
+            arrangement='fixed',
             node=dict(label=[f'{g} (n={int((volumes_a if side == "A" else volumes_b)[g])})'
                              for side, g in nodes], pad=22, thickness=25,
+                      x=node_x, y=node_y,
                       color=[color(g) for _, g in nodes]),
             link=dict(source=[nodes.index(('A', g)) for g in flows['A_Group']],
                       target=[nodes.index(('B', g)) for g in flows['B_Group']],
