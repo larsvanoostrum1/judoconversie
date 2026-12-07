@@ -5,3 +5,22 @@
 
 <h2>Technicalities</h2>
 <p>Plotly dashboards built using custom functions in python notebook, each individually exported to HTML files in the <code>plots/</code> folder.</p>
+
+De rekenregels staan in [conversion.py](conversion.py), de grafieken in
+[dashboard.py](dashboard.py). Zie [METHODOLOGIE.md](METHODOLOGIE.md) voor de
+eerste kwalificerende prestaties, observatietermijnen en historische leeftijdsfilters.
+Het lokale notebook importeert dezelfde functies.
+
+Alle 54 grafieken opnieuw maken vanuit de lokale Podium-export:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python export_dashboard.py
+python validate_dashboard.py
+```
+
+Een ander bronbestand of andere uitvoermap kan met `--data PAD` en `--output MAP`.
+De bronbestanden en het lokale notebook blijven buiten versiebeheer.
+Het geanonimiseerde [controleverslag](plots/validation_report.json) bevat de
+bronhash, controles op de reeksen en de gebruikte termijnen per grafiek.

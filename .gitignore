@@ -3,3 +3,6 @@
 
 # Keep the local analysis notebook out of version control.
 /judo.ipynb
+
+__pycache__/
+*.py[cod]
