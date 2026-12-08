@@ -87,9 +87,9 @@ def conversion_bars(data, events_a, events_b, specifications, start, end):
     series, windows = {}, {}
     for prefix, a_rank, b_rank in specifications:
         series[prefix], windows[prefix] = conversion_series(
-            data, events_a, events_b, a_rank, b_rank, start=start, b_end=end)
-    # In iedere reeks heeft een judoka precies één A-cohort. Reeksen mogen
-    # verschillende eerste A-jaren en observatietermijnen hebben.
+            data, events_a, events_b, a_rank, b_rank, start=start, b_end=end, raw=True)
+    # In iedere reeks heeft een judoka precies één A-cohort, inclusief
+    # recente cohorten die nog geen latere B-prestatie hebben.
     keys = set()
     for pairs in series.values():
         keys.update(zip(pairs['A_Year_num'], pairs['A_Comp.SetDetail']))
@@ -106,7 +106,8 @@ def conversion_bars(data, events_a, events_b, specifications, start, end):
                         f'{prefix}_Hov': hover_athletes(cohort)})
         results.append(row)
     table = pd.DataFrame(results)
-    table.attrs['windows'] = {k: asdict(w) for k, w in windows.items()}
+    table.attrs.update(population='raw', strict_a_before_b=True,
+                       a_start_year=start, a_end_year=end, b_end_year=end)
     return table, windows
 
 
@@ -117,7 +118,7 @@ def plot_forward_conversion_bar_chart(df, cadet_events=None, senior_events=None,
     events_b = senior_events or SENIOR_EVENTS
     data = prepare_results(df, gender, european_only, dutch_only)
     specs = [(p, 3, rank) for p, rank, _ in TIERS]
-    table, windows = conversion_bars(data, events_a, events_b, specs, start_year, end_year)
+    table, _ = conversion_bars(data, events_a, events_b, specs, start_year, end_year)
     fig = go.Figure()
     for (prefix, _, tier), alpha in zip(TIERS, [0.35, 0.55, 0.75, 1]):
         add_conversion_trace(fig, table, prefix, tier, f'rgba(255,102,0,{alpha})')
@@ -127,8 +128,8 @@ def plot_forward_conversion_bar_chart(df, cadet_events=None, senior_events=None,
         for prefix, _, _ in TIERS:
             table[f'{prefix}_Count'] = table[f'{prefix}_Conv']
             table[f'{prefix}_Hover'] = table[f'{prefix}_Hov']
-    subtitle = f'{selection_text(gender, european_only, dutch_only)}; eerste A-medaille → eerste latere B per niveau<br>'
-    subtitle += '<br>'.join(f'{tier}: {window_text(windows[p])}' for p, _, tier in TIERS)
+    subtitle = f'{selection_text(gender, european_only, dutch_only)}; eerste A-medaille → eerste strikt latere B per niveau<br>'
+    subtitle += f'Ruwe data; alle A-cohorten van {start_year} t/m {end_year}; B t/m {end_year}; geen filter op conversietijd'
     decorate(fig, f'Conversie vanaf medaille: {event_name(events_a)} → {event_name(events_b)}',
              subtitle, table.attrs)
     fig.update_layout(barmode='group', yaxis=dict(range=[0, 105], title='Conversie (%)'),
@@ -143,12 +144,12 @@ def plot_cohort_to_medal_conversion(df, event_a_list=None, event_b_list=None,
     events_b = event_b_list or SENIOR_EVENTS
     data = prepare_results(df, gender, european_only, dutch_only)
     specs = [(p, rank, 3) for p, rank, _ in TIERS]
-    table, windows = conversion_bars(data, events_a, events_b, specs, start_year, end_year)
+    table, _ = conversion_bars(data, events_a, events_b, specs, start_year, end_year)
     fig = go.Figure()
     for (prefix, _, tier), alpha in zip(TIERS, [0.35, 0.55, 0.75, 1]):
         add_conversion_trace(fig, table, prefix, tier, f'rgba(0,55,138,{alpha})')
-    subtitle = f'{selection_text(gender, european_only, dutch_only)}; eerste kwalificerende A per niveau → eerste latere B-medaille<br>'
-    subtitle += '<br>'.join(f'{tier}: {window_text(windows[p])}' for p, _, tier in TIERS)
+    subtitle = f'{selection_text(gender, european_only, dutch_only)}; eerste kwalificerende A per niveau → eerste strikt latere B-medaille<br>'
+    subtitle += f'Ruwe data; alle A-cohorten van {start_year} t/m {end_year}; B t/m {end_year}; geen filter op conversietijd'
     decorate(fig, f'Conversie naar medaille: {event_name(events_a)} → {event_name(events_b)}',
              subtitle, table.attrs)
     fig.update_layout(barmode='group', yaxis=dict(range=[0, 105], title='Conversie naar medaille (%)'),
@@ -161,14 +162,11 @@ def plot_european_youth_conversion_bar_chart(df, start_year=2016, gender='All',
     u18 = u18_events or ['European Judo Championships Cadets', 'EYOF', 'World Cadet Championships']
     u21 = u21_events or ['European Judo Championships Juniors', 'World Junior Championships']
     data = prepare_results(df, gender, european_only)
-    # Eén leeftijdspopulatie per A-bronnencombinatie, ook voor de noemer.
-    series, limits = {}, {}
+    series = {}
     for group, events in [('U18_Comb', u18), ('U21_Comb', u21)]:
-        eligible = origin_eligible(data, events, rank=99)
-        limits[group] = origin_thresholds(data, events, rank=99)
         for prefix, rank, _ in TIERS:
             series[group, prefix] = origin_series(
-                eligible, events, SENIOR_EVENTS, a_rank=rank, b_rank=3, b_start=start_year)
+                data, events, SENIOR_EVENTS, a_rank=rank, b_rank=3, b_start=start_year, raw=True)
     keys = set()
     for base in series.values():
         keys.update(zip(base['Year_num'], base['Comp.SetDetail']))
@@ -187,7 +185,7 @@ def plot_european_youth_conversion_bar_chart(df, start_year=2016, gender='All',
                         f'{group}_{prefix}_Hover': '<br>'.join(entries) or 'Geen'})
         results.append(row)
     table = pd.DataFrame(results)
-    table.attrs['birth_year_thresholds'] = limits
+    table.attrs.update(population='raw', strict_a_before_b=True, b_start_year=start_year)
     fig = go.Figure()
     for group, name, rgb in [('U18_Comb', 'U18', '255,102,0'), ('U21_Comb', 'U21', '0,55,138')]:
         for (prefix, _, tier), alpha in zip(TIERS, [0.35, 0.55, 0.75, 1]):
@@ -202,13 +200,10 @@ def plot_european_youth_conversion_bar_chart(df, start_year=2016, gender='All',
                                '%{customdata[0]} / %{customdata[1]} (%{y:.1f}%)<br>'
                                '%{customdata[2]}<extra></extra>'),
             ))
-    birth_text = '; '.join(f'{g.replace("_Comb", "")}: geboren vanaf '
-                           + '/'.join(f'{sex} {year}' for sex, year in lim.items())
-                           for g, lim in limits.items())
     decorate(fig, 'Herkomst van WK/OS-medaillewinnaars',
              f'{selection_text(gender, european_only)}; per niveau eenmaal; eerste kwalificerende A → eerste strikt latere B-medaille<br>'
              f'U18: {event_name(u18)}<br>U21: {event_name(u21)}<br>'
-             f'{birth_text}; onbekende leeftijd uitgesloten; noemer per reeks', table.attrs)
+             'Ruwe data; alle leeftijden, inclusief onbekend; noemer per reeks', table.attrs)
     fig.update_layout(barmode='group', yaxis=dict(range=[0, 105], title='Herkomst (%)'),
                       xaxis_title='Toernooi en jaar van de gekozen B-medaille', margin_t=220)
     if len(fig.data) == 8:

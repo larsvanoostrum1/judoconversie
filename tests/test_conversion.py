@@ -1,5 +1,6 @@
-"""Regressiecontroles voor tellen, volgorde en historische cohortgrenzen."""
+"""Regressiecontroles voor ruwe staafgrafieken, volgorde en gefilterde flows."""
 import unittest
+from unittest.mock import patch
 
 import pandas as pd
 
@@ -7,7 +8,10 @@ from conversion import (
     conversion_series, conversion_window, event_rows, first_pairs, first_results,
     max_age, origin_eligible, origin_series, origin_thresholds, prepare_results,
 )
-from dashboard import build_flow, conversion_bars
+from dashboard import (
+    build_flow, conversion_bars, plot_cohort_to_medal_conversion,
+    plot_european_youth_conversion_bar_chart, plot_forward_conversion_bar_chart,
+)
 
 A = 'World Cadet Championships'
 B = 'World Senior Championships'
@@ -113,6 +117,91 @@ class ConversionTests(unittest.TestCase):
         self.assertEqual(len(pairs), 1)
         self.assertEqual(pairs.iloc[0]['A_Event_Date'], pd.Timestamp('2011-05-01'))
         self.assertEqual(pairs.iloc[0]['B_Event_Date'], pd.Timestamp('2013-05-02'))
+
+
+class RawBarChartTests(unittest.TestCase):
+    def test_recent_cohorts_and_zero_conversions_remain_visible(self):
+        data = prepare_results(pd.DataFrame([
+            result('Lang traject', '2010-05-01'),
+            result('Lang traject', '2020-05-01', B),
+            result('Recent', '2026-05-01'),
+            result('Recent', '2026-05-02', B),
+            result('Zelfde dag', '2026-05-01'),
+            result('Zelfde dag', '2026-05-01', B),
+            result('Zonder B', '2026-05-01'),
+        ]))
+        table, _ = conversion_bars(data, [A], [B], [('T3', 3, 3)], 2009, 2026)
+        recent = table.set_index('Year').loc[2026]
+        self.assertEqual(recent.T3_Total, 3)
+        self.assertEqual(recent.T3_Conv, 1)
+        self.assertAlmostEqual(recent.T3_Pct, 100 / 3)
+        zero, _ = conversion_bars(data, [A], [B], [('T3', 3, 1)], 2009, 2026)
+        self.assertEqual(zero.T3_Total.sum(), 4)
+        self.assertTrue(zero.T3_Pct.eq(0).all())
+        self.assertEqual(table.attrs['population'], 'raw')
+        self.assertNotIn('windows', table.attrs)
+
+    def test_raw_conversion_keeps_early_results_and_respects_explicit_period(self):
+        event = 'European Judo Championships Cadets'
+        data = prepare_results(pd.DataFrame([
+            result('Eerste editie', '2000-05-01', event, rank=7),
+            result('Eerste editie', '2006-05-01', event, rank=7),
+            result('Eerste editie', '2010-05-01', B),
+            result('Toekomstige B', '2026-05-01', event),
+            result('Toekomstige B', '2027-05-01', B),
+            result('Toekomstige A', '2027-05-01', event),
+        ]))
+        pairs, window = conversion_series(data, [event], [B], start=2000, b_end=2026, raw=True)
+        self.assertIsNone(window)
+        self.assertEqual(len(pairs), 2)
+        base = pairs.set_index('A_Person')
+        self.assertEqual(base.loc['Eerste editie', 'A_Event_Date'], pd.Timestamp('2000-05-01'))
+        self.assertTrue(pd.isna(base.loc['Toekomstige B', 'B_Event_Date']))
+        later, _ = conversion_series(data, [event], [B], start=2005, b_end=2026, raw=True)
+        self.assertNotIn('Eerste editie', set(later.A_Person))
+
+    def test_raw_origin_includes_all_ages_and_requires_strict_order(self):
+        event = 'European Judo Championships Cadets'
+        data = prepare_results(pd.DataFrame([
+            result('Ouder', '2000-05-01', event, dob='01-Jan-1970'),
+            result('Ouder', '2016-05-01', B, dob='01-Jan-1970'),
+            result('Onbekend', '2000-05-01', event, dob=None),
+            result('Onbekend', '2016-05-01', B, dob=None),
+            result('Zelfde dag', '2016-05-01', event),
+            result('Zelfde dag', '2016-05-01', B),
+            result('A later', '2016-05-02', event),
+            result('A later', '2016-05-01', B),
+            result('Geen A', '2016-05-01', B),
+        ]))
+        base = origin_series(data, [event], [B], b_start=2016, raw=True).set_index('Person')
+        self.assertEqual(len(base), 5)
+        self.assertEqual(set(base.dropna(subset=['A_Event_Date']).index), {'Ouder', 'Onbekend'})
+        self.assertTrue(base.loc[['Ouder', 'Onbekend'], 'Event_Date'].gt(
+            base.loc[['Ouder', 'Onbekend'], 'A_Event_Date']).all())
+
+    @patch('plotly.graph_objects.Figure.show')
+    def test_all_three_chart_functions_use_raw_populations(self, _show):
+        event = 'European Judo Championships Cadets'
+        df = pd.DataFrame([
+            result('Onbekend', '2026-05-01', event, dob=None),
+            result('Onbekend', '2026-05-02', B, dob=None),
+            result('Geen conversie', '2026-05-01', event, dob=None),
+            result('Ouder zonder A', '2026-05-02', B, dob='01-Jan-1970'),
+        ])
+        forward, forward_table = plot_forward_conversion_bar_chart(
+            df, cadet_events=[event], start_year=2000)
+        medal, medal_table = plot_cohort_to_medal_conversion(
+            df, event_a_list=[event], start_year=2000)
+        origin, origin_table = plot_european_youth_conversion_bar_chart(
+            df, european_only=False, u18_events=[event], u21_events=[event])
+        for fig, table in [(forward, forward_table), (medal, medal_table)]:
+            self.assertEqual(table.T3_Total.sum(), 2)
+            self.assertEqual(table.T3_Conv.sum(), 1)
+            self.assertEqual(fig.layout.meta['population'], 'raw')
+            self.assertNotIn('windows', fig.layout.meta)
+        self.assertEqual(origin_table.U18_Comb_Part_Total.sum(), 2)
+        self.assertEqual(origin_table.U18_Comb_Part_Count.sum(), 1)
+        self.assertNotIn('birth_year_thresholds', origin.layout.meta)
 
 
 class OriginTests(unittest.TestCase):

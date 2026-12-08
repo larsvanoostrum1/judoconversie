@@ -375,8 +375,8 @@ def main():
         event_a_list=['European Judo Championships Cadets'],
         event_b_list=['World Senior Championships', 'Olympic Games'],
         gender='Women',
-        start_year = 2005,
-        end_year = 2023,
+        start_year = 2000,
+        end_year = 2026,
         export_html_path=PLOTS_DIR / 'women_cadet_EC_cohort_conversion.html'
     )
 
@@ -385,7 +385,7 @@ def main():
         event_a_list=['European Judo Championships Juniors'],
         event_b_list=['World Senior Championships', 'Olympic Games'],
         gender='Women',
-        start_year = 2004,
+        start_year = 2000,
         end_year = 2026,
         export_html_path=PLOTS_DIR / 'women_junior_EC_cohort_conversion.html'
     )
@@ -426,8 +426,8 @@ def main():
         event_a_list=['European Judo Championships Cadets'],
         event_b_list=['World Senior Championships', 'Olympic Games'],
         gender='Men',
-        start_year = 2005,
-        end_year = 2023,
+        start_year = 2000,
+        end_year = 2026,
         export_html_path=PLOTS_DIR / 'men_cadet_EC_cohort_conversion.html'
     )
 
@@ -436,7 +436,7 @@ def main():
         event_a_list=['European Judo Championships Juniors'],
         event_b_list=['World Senior Championships', 'Olympic Games'],
         gender='Men',
-        start_year = 2004,
+        start_year = 2000,
         end_year = 2026,
         export_html_path=PLOTS_DIR / 'men_junior_EC_cohort_conversion.html'
     )
@@ -489,7 +489,7 @@ def main():
             df,
             event_a_list=['European Judo Championships U23'],
             event_b_list=['World Senior Championships', 'Olympic Games'],
-            start_year=2004, end_year=2026,
+            start_year=2003, end_year=2026,
             gender=gender, european_only=True,
             export_html_path=PLOTS_DIR / f'{prefix}_U23_EC_cohort_conversion.html'
         )

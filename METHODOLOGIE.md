@@ -1,6 +1,6 @@
 # Conversie en herkomst
 
-Regelversie: 7 december 2026. Eenheid: unieke individuele judoka per reeks.
+Regelversie: 8 december 2026. Eenheid: unieke individuele judoka per reeks.
 Een reeks betreft een combinatie van A-toernooien, B-toernooien, geslacht,
 regiofilter en prestatieniveaus. Uitslagen van teams tellen niet mee.
 
@@ -21,15 +21,38 @@ per reeks, niet eenmaal over alle verschillende prestatieniveaus samen.
 
 Bij conversie krijgt een judoka precies één A-jaar per reeks. Een eerste
 A-prestatie vóór een gekozen startjaar wordt niet vervangen door een latere
-A-prestatie binnen de selectie. Bij herkomst blijft een leeftijdsgeschikte
+A-prestatie binnen de selectie. Bij herkomst blijft een
 B-judoka zonder voorafgaande kwalificerende A-prestatie in de noemer.
 Met een geldig A→B-paar wordt de eerste latere B gekozen; zonder zo'n paar
 wordt de eerste B opgenomen als herkomst zonder aangetoonde A-prestatie.
 Een judoka kan daardoor per prestatieniveau bij een ander B-jaar horen.
 
-De staafgrafieken tonen afzonderlijke reeksen met hun eigen noemer en
-observatietermijn. Ontbreekt een noemer, dan ontbreekt ook het percentage;
-dit wordt niet als 0% weergegeven. Hovers tonen de gekozen datums.
+De staafgrafieken tonen afzonderlijke reeksen met hun eigen noemer.
+Ontbreekt een noemer, dan ontbreekt ook het percentage; dit wordt niet als
+0% weergegeven. Hovers tonen de gekozen datums.
+
+## Ruwe data in de drie tabbladen met staafgrafieken
+
+De tabbladen **herkomst**, **conversie vanaf medaille** en **conversie naar
+medaille** tonen alle beschikbare waarnemingen binnen de gekozen toernooien,
+periode, geslacht en regio. Er geldt geen filter op leeftijd of geboortejaar,
+geen uitsluiting wegens onbekende leeftijd en geen berekende observatietermijn.
+Ook beschikbare uitslagen van vóór de hieronder beschreven dekkingsgrenzen
+tellen mee. De eerste kwalificerende A en de eerste strikt latere B blijven
+de gekozen prestaties; iedere judoka telt eenmaal per reeks.
+
+Bij conversie lopen A en B tot en met het opgegeven eindjaar (in de exports
+2026). Recente A-cohorten blijven in de noemer, ook als zij nog geen B hebben.
+Zonder waargenomen conversies is het percentage 0% als de noemer positief is.
+Bij herkomst tellen alle B-medaillewinnaars binnen de selectie mee, ook zonder
+aangetoonde eerdere A-prestatie. De exports tonen B vanaf 2016.
+
+Recente cohorten hebben minder tijd gehad om te converteren. Verschillen in
+historische uitslagdekking worden in deze ruwe staafgrafieken niet gecorrigeerd.
+De Plotly-metadata markeert deze grafieken met `population: raw` en
+`strict_a_before_b: true`; er zijn geen berekende leeftijds- of tijdsgrenzen.
+
+## Flowdiagrammen
 
 De flows zijn disjunct: iedere judoka staat in één A-groep en één B-groep.
 Bij groepering op podium wordt de eerste A-medaille gebruikt als die is
@@ -41,7 +64,7 @@ Bij flows met afzonderlijke A-plaatsen wordt de eerste prestatie op de
 hoogste waargenomen A-plaats gebruikt. De groepen zijn geen optelbare,
 onafhankelijke schattingen van ieder mogelijk A-niveau.
 
-## Tijd om te converteren
+## Tijd om te converteren bij flowdiagrammen
 
 De gemiddelde conversietijd is het rekenkundig gemiddelde van de positieve
 verschillen tussen de gekozen A- en B-datums, in dagen / 365,2425. Iedere
@@ -67,7 +90,7 @@ Langere, nog onafgeronde trajecten ontbreken in dat gemiddelde. De methode
 garandeert dus geen volledige carrièreobservatie of onvertekende uiteindelijke
 conversiekans; er is geen overlevingsmodel toegepast.
 
-## Historische leeftijd en dekking
+## Historische leeftijd en dekking bij flowdiagrammen
 
 De herkomstpopulatie moet jong genoeg zijn geweest bij het begin van de
 bruikbare A-historie. De bovengrens is de leeftijd die iemand in dat kalenderjaar
@@ -98,10 +121,9 @@ Voor herkomst vanuit een combinatie van toernooien moet de judoka voor
 **alle gekozen A-bronnen** binnen de waarneembare cohorten vallen. Zo bepaalt
 EYOF-dekking vanaf 2013 mede de grens voor de brede U18-combinatie.
 
-De leeftijdsfilter geldt voor teller én noemer. In de herkomststaafgrafieken
-wordt voor alle niveaus binnen één U18- of U21-bronnencombinatie dezelfde
-deelnamegeschikte leeftijdspopulatie gebruikt. Verschillende combinaties
-kunnen verschillende noemers hebben.
+De leeftijdsfilter geldt bij de herkomstflowdiagrammen voor teller én noemer.
+Verschillende combinaties kunnen verschillende noemers hebben. Deze filter
+geldt niet voor de drie tabbladen met ruwe staafgrafieken.
 
 Geboortegegevens worden afgeleid uit DoB, daarna YoB. Bekende geboortejaren
 mogen binnen dezelfde naam en hetzelfde geslacht worden aangevuld wanneer
@@ -139,5 +161,5 @@ Historische primaire bronnen, geraadpleegd op 7 december 2026:
 Reproductie: `python -m unittest discover -s tests -v`, vervolgens
 `python export_dashboard.py` en `python validate_dashboard.py`.
 Het geanonimiseerde `plots/validation_report.json` bevat de bronhash,
-84 controles op bronreeksen, de exportcontroles en de gebruikte termijnen.
+132 controles op ruwe bronreeksen, de exportcontroles en de metadata per grafiek.
 Het lokale notebook importeert dezelfde functies.

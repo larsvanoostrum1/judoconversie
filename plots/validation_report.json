@@ -1,5 +1,5 @@
 {
-  "rule_version": "2026-12-07",
+  "rule_version": "2026-12-08",
   "source": {
     "file": "f305075de2044181a8c7897b9b1641ea.csv",
     "sha256": "173eda10c1207aa3b988594b8a81c950ef5b7cfdc52d2e4bfb6c4185b6dae29e",
@@ -13,15 +13,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 99,
       "b_rank": 3,
-      "athletes_in_denominator": 1660,
-      "conversions": 39,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.593325778620161,
-        "followup_years": 7,
-        "converted_athletes": 43
-      },
+      "athletes_in_denominator": 2827,
+      "conversions": 43,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -29,15 +24,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 7,
       "b_rank": 3,
-      "athletes_in_denominator": 373,
-      "conversions": 19,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.598148677062002,
-        "followup_years": 6,
-        "converted_athletes": 22
-      },
+      "athletes_in_denominator": 667,
+      "conversions": 22,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -45,15 +35,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 5,
       "b_rank": 3,
-      "athletes_in_denominator": 278,
-      "conversions": 18,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.67137880019048,
-        "followup_years": 6,
-        "converted_athletes": 21
-      },
+      "athletes_in_denominator": 503,
+      "conversions": 21,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -61,15 +46,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 3,
       "b_rank": 3,
-      "athletes_in_denominator": 186,
-      "conversions": 15,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.580015533595931,
-        "followup_years": 6,
-        "converted_athletes": 17
-      },
+      "athletes_in_denominator": 340,
+      "conversions": 17,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -77,15 +57,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 3,
       "b_rank": 7,
-      "athletes_in_denominator": 186,
-      "conversions": 28,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.113481387862725,
-        "followup_years": 7,
-        "converted_athletes": 31
-      },
+      "athletes_in_denominator": 340,
+      "conversions": 31,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -93,15 +68,10 @@
       "event_a": "World Cadet Championships",
       "a_rank": 3,
       "b_rank": 5,
-      "athletes_in_denominator": 186,
-      "conversions": 20,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.0364626988171635,
-        "followup_years": 7,
-        "converted_athletes": 22
-      },
+      "athletes_in_denominator": 340,
+      "conversions": 22,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -109,15 +79,54 @@
       "event_a": "World Cadet Championships",
       "a_rank": 3,
       "b_rank": 99,
-      "athletes_in_denominator": 186,
-      "conversions": 66,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.491484459388563,
-        "followup_years": 5,
-        "converted_athletes": 79
-      },
+      "athletes_in_denominator": 340,
+      "conversions": 79,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Cadet Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 42,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Cadet Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 21,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Cadet Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 20,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 16,
+      "population": "raw",
+      "direction": "origination",
       "status": "geslaagd"
     },
     {
@@ -125,15 +134,10 @@
       "event_a": "European Judo Championships Cadets",
       "a_rank": 99,
       "b_rank": 3,
-      "athletes_in_denominator": 2687,
-      "conversions": 52,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.929795260995189,
-        "followup_years": 8,
-        "converted_athletes": 57
-      },
+      "athletes_in_denominator": 4101,
+      "conversions": 64,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -141,15 +145,10 @@
       "event_a": "European Judo Championships Cadets",
       "a_rank": 7,
       "b_rank": 3,
-      "athletes_in_denominator": 794,
-      "conversions": 34,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.146825258080109,
-        "followup_years": 8,
-        "converted_athletes": 37
-      },
+      "athletes_in_denominator": 1318,
+      "conversions": 44,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -157,15 +156,10 @@
       "event_a": "European Judo Championships Cadets",
       "a_rank": 5,
       "b_rank": 3,
-      "athletes_in_denominator": 594,
-      "conversions": 32,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.071857347222344,
-        "followup_years": 8,
-        "converted_athletes": 35
-      },
+      "athletes_in_denominator": 1021,
+      "conversions": 42,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -173,15 +167,10 @@
       "event_a": "European Judo Championships Cadets",
       "a_rank": 3,
       "b_rank": 3,
-      "athletes_in_denominator": 557,
-      "conversions": 35,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.904497120334256,
-        "followup_years": 7,
-        "converted_athletes": 38
-      },
+      "athletes_in_denominator": 732,
+      "conversions": 38,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -189,47 +178,153 @@
       "event_a": "European Judo Championships Cadets",
       "a_rank": 3,
       "b_rank": 7,
-      "athletes_in_denominator": 557,
-      "conversions": 65,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.983607178593774,
-        "followup_years": 7,
-        "converted_athletes": 69
-      },
+      "athletes_in_denominator": 732,
+      "conversions": 69,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
       "gender": "Men",
       "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 732,
+      "conversions": 54,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 732,
+      "conversions": 173,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 54,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 35,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 33,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 30,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 4334,
+      "conversions": 186,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 1030,
+      "conversions": 141,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 776,
+      "conversions": 127,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 526,
+      "conversions": 108,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 526,
+      "conversions": 147,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
       "a_rank": 3,
       "b_rank": 5,
       "athletes_in_denominator": 526,
-      "conversions": 50,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.080886645833222,
-        "followup_years": 8,
-        "converted_athletes": 54
-      },
+      "conversions": 126,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
       "gender": "Men",
-      "event_a": "European Judo Championships Cadets",
+      "event_a": "World Junior Championships",
       "a_rank": 3,
       "b_rank": 99,
-      "athletes_in_denominator": 557,
-      "conversions": 160,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.332778155426945,
-        "followup_years": 6,
-        "converted_athletes": 173
-      },
+      "athletes_in_denominator": 526,
+      "conversions": 267,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -237,927 +332,912 @@
       "event_a": "World Junior Championships",
       "a_rank": 99,
       "b_rank": 3,
-      "athletes_in_denominator": 3148,
-      "conversions": 171,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.187318103063211,
-        "followup_years": 6,
-        "converted_athletes": 186
-      },
+      "athletes_in_denominator": 169,
+      "with_prior_a": 128,
+      "population": "raw",
+      "direction": "origination",
       "status": "geslaagd"
     },
     {
       "gender": "Men",
       "event_a": "World Junior Championships",
       "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 96,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 87,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 75,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 3230,
+      "conversions": 113,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 1146,
+      "conversions": 100,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 906,
+      "conversions": 93,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 649,
+      "conversions": 84,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 649,
+      "conversions": 141,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 649,
+      "conversions": 113,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 649,
+      "conversions": 312,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 82,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 71,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 66,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 58,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 2413,
+      "conversions": 89,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 1002,
+      "conversions": 76,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 776,
+      "conversions": 72,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 534,
+      "conversions": 66,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 534,
+      "conversions": 118,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 534,
+      "conversions": 92,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 534,
+      "conversions": 273,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 62,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 50,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 47,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 43,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 1229,
+      "conversions": 14,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 447,
+      "conversions": 9,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 335,
+      "conversions": 8,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 224,
+      "conversions": 7,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 224,
+      "conversions": 20,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 224,
+      "conversions": 13,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 224,
+      "conversions": 52,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 14,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 9,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 8,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Men",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 169,
+      "with_prior_a": 7,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 2110,
+      "conversions": 49,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 646,
+      "conversions": 35,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 493,
+      "conversions": 30,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 332,
+      "conversions": 25,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 332,
+      "conversions": 44,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 332,
+      "conversions": 39,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 332,
+      "conversions": 99,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 49,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 35,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 30,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Cadet Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 25,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 2969,
+      "conversions": 71,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 1207,
+      "conversions": 56,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 939,
+      "conversions": 51,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 684,
+      "conversions": 48,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 684,
+      "conversions": 88,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 684,
+      "conversions": 75,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 684,
+      "conversions": 201,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 58,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 45,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 40,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Cadets",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 37,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 2936,
+      "conversions": 168,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 973,
+      "conversions": 134,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 737,
+      "conversions": 123,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 504,
+      "conversions": 109,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 504,
+      "conversions": 165,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 504,
+      "conversions": 141,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 504,
+      "conversions": 276,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 115,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 93,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 88,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "World Junior Championships",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 77,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 2197,
+      "conversions": 108,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 1001,
+      "conversions": 100,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 5,
       "b_rank": 3,
       "athletes_in_denominator": 800,
-      "conversions": 133,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.713161279179281,
-        "followup_years": 5,
-        "converted_athletes": 141
-      },
+      "conversions": 95,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
-      "event_a": "World Junior Championships",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 606,
-      "conversions": 119,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.479086513495861,
-        "followup_years": 5,
-        "converted_athletes": 127
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "World Junior Championships",
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
       "a_rank": 3,
       "b_rank": 3,
-      "athletes_in_denominator": 407,
-      "conversions": 101,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.293494504792477,
-        "followup_years": 5,
-        "converted_athletes": 108
-      },
+      "athletes_in_denominator": 587,
+      "conversions": 82,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
-      "event_a": "World Junior Championships",
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
       "a_rank": 3,
       "b_rank": 7,
-      "athletes_in_denominator": 431,
-      "conversions": 142,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.8274636192457914,
-        "followup_years": 4,
-        "converted_athletes": 147
-      },
+      "athletes_in_denominator": 587,
+      "conversions": 140,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
-      "event_a": "World Junior Championships",
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
       "a_rank": 3,
       "b_rank": 5,
-      "athletes_in_denominator": 407,
-      "conversions": 119,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.201513867010078,
-        "followup_years": 5,
-        "converted_athletes": 126
-      },
+      "athletes_in_denominator": 587,
+      "conversions": 115,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
-      "event_a": "World Junior Championships",
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
       "a_rank": 3,
       "b_rank": 99,
-      "athletes_in_denominator": 456,
-      "conversions": 258,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2023,
-        "mean_years": 2.5215405731028993,
-        "followup_years": 3,
-        "converted_athletes": 267
-      },
+      "athletes_in_denominator": 587,
+      "conversions": 305,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
+      "gender": "Women",
       "event_a": "European Judo Championships Juniors",
       "a_rank": 99,
       "b_rank": 3,
-      "athletes_in_denominator": 2365,
-      "conversions": 92,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.97203891727393,
-        "followup_years": 6,
-        "converted_athletes": 99
-      },
+      "athletes_in_denominator": 152,
+      "with_prior_a": 79,
+      "population": "raw",
+      "direction": "origination",
       "status": "geslaagd"
     },
     {
-      "gender": "Men",
+      "gender": "Women",
       "event_a": "European Judo Championships Juniors",
       "a_rank": 7,
       "b_rank": 3,
-      "athletes_in_denominator": 807,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 75,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 70,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships Juniors",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 58,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 1573,
+      "conversions": 96,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 871,
       "conversions": 79,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.449644716770684,
-        "followup_years": 6,
-        "converted_athletes": 86
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 619,
-      "conversions": 73,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.3465432147862915,
-        "followup_years": 6,
-        "converted_athletes": 79
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 519,
-      "conversions": 78,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.149905297752275,
-        "followup_years": 6,
-        "converted_athletes": 84
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 539,
-      "conversions": 133,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.511410542990553,
-        "followup_years": 5,
-        "converted_athletes": 141
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 539,
-      "conversions": 108,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.807207431164203,
-        "followup_years": 5,
-        "converted_athletes": 113
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 585,
-      "conversions": 298,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2023,
-        "mean_years": 2.863104825157434,
-        "followup_years": 3,
-        "converted_athletes": 312
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1902,
-      "conversions": 84,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.733156738331383,
-        "followup_years": 5,
-        "converted_athletes": 88
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 773,
-      "conversions": 72,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.262811693600827,
-        "followup_years": 5,
-        "converted_athletes": 75
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 593,
-      "conversions": 68,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.012152065283272,
-        "followup_years": 5,
-        "converted_athletes": 71
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 439,
-      "conversions": 64,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.912883947381575,
-        "followup_years": 4,
-        "converted_athletes": 66
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 439,
-      "conversions": 114,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.6416947505157644,
-        "followup_years": 4,
-        "converted_athletes": 118
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 416,
-      "conversions": 88,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.1084973027152,
-        "followup_years": 5,
-        "converted_athletes": 92
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 487,
-      "conversions": 266,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2024,
-        "mean_years": 1.874563693081527,
-        "followup_years": 2,
-        "converted_athletes": 273
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 709,
-      "conversions": 11,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.152272609489389,
-        "followup_years": 7,
-        "converted_athletes": 14
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 255,
-      "conversions": 7,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.798582828911993,
-        "followup_years": 6,
-        "converted_athletes": 9
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 191,
-      "conversions": 6,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.76055634270382,
-        "followup_years": 6,
-        "converted_athletes": 8
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 128,
-      "conversions": 5,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.581810128104713,
-        "followup_years": 6,
-        "converted_athletes": 7
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 128,
-      "conversions": 18,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.785491830769968,
-        "followup_years": 7,
-        "converted_athletes": 20
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 128,
-      "conversions": 11,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.743464958212693,
-        "followup_years": 7,
-        "converted_athletes": 13
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Men",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 128,
-      "conversions": 40,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.213744187870966,
-        "followup_years": 5,
-        "converted_athletes": 52
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1026,
-      "conversions": 41,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.214943719946756,
-        "followup_years": 8,
-        "converted_athletes": 49
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 376,
-      "conversions": 33,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.263079617357938,
-        "followup_years": 7,
-        "converted_athletes": 35
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 285,
-      "conversions": 28,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.981779228868491,
-        "followup_years": 6,
-        "converted_athletes": 30
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 191,
-      "conversions": 23,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.64107408091884,
-        "followup_years": 6,
-        "converted_athletes": 25
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 191,
-      "conversions": 38,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.610220357956451,
-        "followup_years": 6,
-        "converted_athletes": 44
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 191,
-      "conversions": 35,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.662061893196002,
-        "followup_years": 6,
-        "converted_athletes": 39
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Cadet Championships",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 191,
-      "conversions": 75,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.365468272324676,
-        "followup_years": 5,
-        "converted_athletes": 99
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1853,
-      "conversions": 58,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.890821829506402,
-        "followup_years": 8,
-        "converted_athletes": 63
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 723,
-      "conversions": 44,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.441916443641325,
-        "followup_years": 8,
-        "converted_athletes": 48
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 550,
-      "conversions": 38,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2018,
-        "mean_years": 7.073159899658891,
-        "followup_years": 8,
-        "converted_athletes": 43
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 517,
-      "conversions": 45,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.934091733574269,
-        "followup_years": 7,
-        "converted_athletes": 48
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 517,
-      "conversions": 81,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.639362266787882,
-        "followup_years": 7,
-        "converted_athletes": 88
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 517,
-      "conversions": 70,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.6837785854603435,
-        "followup_years": 7,
-        "converted_athletes": 75
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Cadets",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 517,
-      "conversions": 182,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.4105401315019455,
-        "followup_years": 6,
-        "converted_athletes": 201
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1992,
-      "conversions": 147,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.566113609451255,
-        "followup_years": 6,
-        "converted_athletes": 160
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 760,
-      "conversions": 131,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.758768428131831,
-        "followup_years": 5,
-        "converted_athletes": 134
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 577,
-      "conversions": 120,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.645360074003624,
-        "followup_years": 5,
-        "converted_athletes": 123
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 399,
-      "conversions": 106,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.4636675658430525,
-        "followup_years": 5,
-        "converted_athletes": 109
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 419,
-      "conversions": 161,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.6405202770015186,
-        "followup_years": 4,
-        "converted_athletes": 165
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 419,
-      "conversions": 139,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.869536400983374,
-        "followup_years": 4,
-        "converted_athletes": 141
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "World Junior Championships",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 439,
-      "conversions": 267,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2023,
-        "mean_years": 2.5783048843963408,
-        "followup_years": 3,
-        "converted_athletes": 276
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1500,
-      "conversions": 89,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.432641948305918,
-        "followup_years": 7,
-        "converted_athletes": 97
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 694,
-      "conversions": 80,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.812268945835816,
-        "followup_years": 6,
-        "converted_athletes": 89
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 536,
-      "conversions": 74,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.515991974633787,
-        "followup_years": 6,
-        "converted_athletes": 83
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 461,
-      "conversions": 75,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.364494721766042,
-        "followup_years": 6,
-        "converted_athletes": 82
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 480,
-      "conversions": 133,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.673001010092121,
-        "followup_years": 5,
-        "converted_athletes": 140
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 480,
-      "conversions": 110,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.83042981271228,
-        "followup_years": 5,
-        "converted_athletes": 115
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships Juniors",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 500,
-      "conversions": 283,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.203360174920839,
-        "followup_years": 4,
-        "converted_athletes": 305
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 1155,
-      "conversions": 88,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.174159405509125,
-        "followup_years": 6,
-        "converted_athletes": 96
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 663,
-      "conversions": 75,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.70077838869494,
-        "followup_years": 5,
-        "converted_athletes": 79
-      },
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -1165,15 +1245,10 @@
       "event_a": "European Judo Championships U23",
       "a_rank": 5,
       "b_rank": 3,
-      "athletes_in_denominator": 512,
-      "conversions": 72,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.555589058891299,
-        "followup_years": 5,
-        "converted_athletes": 76
-      },
+      "athletes_in_denominator": 678,
+      "conversions": 76,
+      "population": "raw",
+      "direction": "conversion",
       "status": "geslaagd"
     },
     {
@@ -1181,1006 +1256,409 @@
       "event_a": "European Judo Championships U23",
       "a_rank": 3,
       "b_rank": 3,
-      "athletes_in_denominator": 388,
-      "conversions": 65,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2021,
-        "mean_years": 4.229471128621813,
-        "followup_years": 5,
-        "converted_athletes": 69
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 409,
-      "conversions": 127,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.4466543779930743,
-        "followup_years": 4,
-        "converted_athletes": 133
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 409,
-      "conversions": 101,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.6782727597734066,
-        "followup_years": 4,
-        "converted_athletes": 104
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "European Judo Championships U23",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 430,
-      "conversions": 277,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2023,
-        "mean_years": 2.1243429875838973,
-        "followup_years": 3,
-        "converted_athletes": 291
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 99,
-      "b_rank": 3,
-      "athletes_in_denominator": 523,
-      "conversions": 25,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.596834827393976,
-        "followup_years": 7,
-        "converted_athletes": 27
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 7,
-      "b_rank": 3,
-      "athletes_in_denominator": 243,
-      "conversions": 22,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.700571081769875,
-        "followup_years": 7,
-        "converted_athletes": 24
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 5,
-      "b_rank": 3,
-      "athletes_in_denominator": 186,
-      "conversions": 20,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.541606541606541,
-        "followup_years": 7,
-        "converted_athletes": 22
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 3,
-      "athletes_in_denominator": 124,
-      "conversions": 17,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2019,
-        "mean_years": 6.427020548352338,
-        "followup_years": 7,
-        "converted_athletes": 19
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 7,
-      "athletes_in_denominator": 124,
-      "conversions": 24,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.133858869862795,
-        "followup_years": 6,
-        "converted_athletes": 29
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 5,
-      "athletes_in_denominator": 124,
-      "conversions": 23,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2020,
-        "mean_years": 5.254651970190277,
-        "followup_years": 6,
-        "converted_athletes": 27
-      },
-      "status": "geslaagd"
-    },
-    {
-      "gender": "Women",
-      "event_a": "EYOF",
-      "a_rank": 3,
-      "b_rank": 99,
-      "athletes_in_denominator": 155,
+      "athletes_in_denominator": 492,
       "conversions": 69,
-      "window": {
-        "b_end_year": 2026,
-        "a_end_year": 2022,
-        "mean_years": 3.72769738875819,
-        "followup_years": 4,
-        "converted_athletes": 74
-      },
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 492,
+      "conversions": 133,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 492,
+      "conversions": 104,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 492,
+      "conversions": 291,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 72,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 58,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 56,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "European Judo Championships U23",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 53,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 941,
+      "conversions": 27,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 428,
+      "conversions": 24,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 329,
+      "conversions": 22,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 219,
+      "conversions": 19,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 7,
+      "athletes_in_denominator": 219,
+      "conversions": 29,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 5,
+      "athletes_in_denominator": 219,
+      "conversions": 27,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 99,
+      "athletes_in_denominator": 219,
+      "conversions": 74,
+      "population": "raw",
+      "direction": "conversion",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 99,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 27,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 7,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 24,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 5,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 22,
+      "population": "raw",
+      "direction": "origination",
+      "status": "geslaagd"
+    },
+    {
+      "gender": "Women",
+      "event_a": "EYOF",
+      "a_rank": 3,
+      "b_rank": 3,
+      "athletes_in_denominator": 152,
+      "with_prior_a": 19,
+      "population": "raw",
+      "direction": "origination",
       "status": "geslaagd"
     }
   ],
   "exports": {
     "men_broad_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Men": 1996
-        },
-        "U21_Comb": {
-          "Men": 1985
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "women_broad_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Women": 1996
-        },
-        "U21_Comb": {
-          "Women": 1985
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "men_WK_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Men": 1993
-        },
-        "U21_Comb": {
-          "Men": 1981
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "women_WK_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Women": 1993
-        },
-        "U21_Comb": {
-          "Women": 1983
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "men_EK_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Men": 1989
-        },
-        "U21_Comb": {
-          "Men": 1985
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "women_EK_origination.html": {
-      "birth_year_thresholds": {
-        "U18_Comb": {
-          "Women": 1989
-        },
-        "U21_Comb": {
-          "Women": 1985
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "b_start_year": 2016
     },
     "men_cadet_worlds_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.491484459388563,
-          "followup_years": 5,
-          "converted_athletes": 79
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.113481387862725,
-          "followup_years": 7,
-          "converted_athletes": 31
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.0364626988171635,
-          "followup_years": 7,
-          "converted_athletes": 22
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.580015533595931,
-          "followup_years": 6,
-          "converted_athletes": 17
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2009,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_cadet_worlds_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.365468272324676,
-          "followup_years": 5,
-          "converted_athletes": 99
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.610220357956451,
-          "followup_years": 6,
-          "converted_athletes": 44
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.662061893196002,
-          "followup_years": 6,
-          "converted_athletes": 39
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.64107408091884,
-          "followup_years": 6,
-          "converted_athletes": 25
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2009,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_cadet_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.332778155426945,
-          "followup_years": 6,
-          "converted_athletes": 173
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.983607178593774,
-          "followup_years": 7,
-          "converted_athletes": 69
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2018,
-          "mean_years": 7.080886645833222,
-          "followup_years": 8,
-          "converted_athletes": 54
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.904497120334256,
-          "followup_years": 7,
-          "converted_athletes": 38
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_cadet_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.4105401315019455,
-          "followup_years": 6,
-          "converted_athletes": 201
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.639362266787882,
-          "followup_years": 7,
-          "converted_athletes": 88
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.6837785854603435,
-          "followup_years": 7,
-          "converted_athletes": 75
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.934091733574269,
-          "followup_years": 7,
-          "converted_athletes": 48
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_cadet_EYOF_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.213744187870966,
-          "followup_years": 5,
-          "converted_athletes": 52
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.785491830769968,
-          "followup_years": 7,
-          "converted_athletes": 20
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.743464958212693,
-          "followup_years": 7,
-          "converted_athletes": 13
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.581810128104713,
-          "followup_years": 6,
-          "converted_athletes": 7
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_cadet_EYOF_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.72769738875819,
-          "followup_years": 4,
-          "converted_athletes": 74
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.133858869862795,
-          "followup_years": 6,
-          "converted_athletes": 29
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.254651970190277,
-          "followup_years": 6,
-          "converted_athletes": 27
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.427020548352338,
-          "followup_years": 7,
-          "converted_athletes": 19
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_junior_worlds_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2023,
-          "mean_years": 2.5215405731028993,
-          "followup_years": 3,
-          "converted_athletes": 267
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.8274636192457914,
-          "followup_years": 4,
-          "converted_athletes": 147
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.201513867010078,
-          "followup_years": 5,
-          "converted_athletes": 126
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.293494504792477,
-          "followup_years": 5,
-          "converted_athletes": 108
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_junior_worlds_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2023,
-          "mean_years": 2.524212600314561,
-          "followup_years": 3,
-          "converted_athletes": 179
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.7027564985017904,
-          "followup_years": 4,
-          "converted_athletes": 99
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.963265340633881,
-          "followup_years": 4,
-          "converted_athletes": 85
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.92019272692387,
-          "followup_years": 5,
-          "converted_athletes": 63
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_junior_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2023,
-          "mean_years": 2.863104825157434,
-          "followup_years": 3,
-          "converted_athletes": 312
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.511410542990553,
-          "followup_years": 5,
-          "converted_athletes": 141
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.807207431164203,
-          "followup_years": 5,
-          "converted_athletes": 113
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.149905297752275,
-          "followup_years": 6,
-          "converted_athletes": 84
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_junior_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.203360174920839,
-          "followup_years": 4,
-          "converted_athletes": 305
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.673001010092121,
-          "followup_years": 5,
-          "converted_athletes": 140
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.83042981271228,
-          "followup_years": 5,
-          "converted_athletes": 115
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.364494721766042,
-          "followup_years": 6,
-          "converted_athletes": 82
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_U23_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2024,
-          "mean_years": 1.874563693081527,
-          "followup_years": 2,
-          "converted_athletes": 273
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.6416947505157644,
-          "followup_years": 4,
-          "converted_athletes": 118
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.1084973027152,
-          "followup_years": 5,
-          "converted_athletes": 92
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.912883947381575,
-          "followup_years": 4,
-          "converted_athletes": 66
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2003,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_U23_EC_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2023,
-          "mean_years": 2.1243429875838973,
-          "followup_years": 3,
-          "converted_athletes": 291
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.4466543779930743,
-          "followup_years": 4,
-          "converted_athletes": 133
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2022,
-          "mean_years": 3.6782727597734066,
-          "followup_years": 4,
-          "converted_athletes": 104
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.229471128621813,
-          "followup_years": 5,
-          "converted_athletes": 69
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2003,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_cadet_WC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.593325778620161,
-          "followup_years": 7,
-          "converted_athletes": 43
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.598148677062002,
-          "followup_years": 6,
-          "converted_athletes": 22
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.67137880019048,
-          "followup_years": 6,
-          "converted_athletes": 21
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.580015533595931,
-          "followup_years": 6,
-          "converted_athletes": 17
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_cadet_WC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2018,
-          "mean_years": 7.214943719946756,
-          "followup_years": 8,
-          "converted_athletes": 49
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.263079617357938,
-          "followup_years": 7,
-          "converted_athletes": 35
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.981779228868491,
-          "followup_years": 6,
-          "converted_athletes": 30
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.64107408091884,
-          "followup_years": 6,
-          "converted_athletes": 25
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_cadet_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2023,
-          "a_end_year": 2014,
-          "mean_years": 8.144254589695185,
-          "followup_years": 9,
-          "converted_athletes": 43
-        },
-        "T7": {
-          "b_end_year": 2023,
-          "a_end_year": 2015,
-          "mean_years": 7.153662097295436,
-          "followup_years": 8,
-          "converted_athletes": 28
-        },
-        "T5": {
-          "b_end_year": 2023,
-          "a_end_year": 2015,
-          "mean_years": 7.152325737922978,
-          "followup_years": 8,
-          "converted_athletes": 27
-        },
-        "T3": {
-          "b_end_year": 2023,
-          "a_end_year": 2016,
-          "mean_years": 6.6379310881251365,
-          "followup_years": 7,
-          "converted_athletes": 22
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_cadet_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2023,
-          "a_end_year": 2015,
-          "mean_years": 7.573175231648711,
-          "followup_years": 8,
-          "converted_athletes": 44
-        },
-        "T7": {
-          "b_end_year": 2023,
-          "a_end_year": 2016,
-          "mean_years": 6.858799290882085,
-          "followup_years": 7,
-          "converted_athletes": 32
-        },
-        "T5": {
-          "b_end_year": 2023,
-          "a_end_year": 2016,
-          "mean_years": 6.648550848637092,
-          "followup_years": 7,
-          "converted_athletes": 30
-        },
-        "T3": {
-          "b_end_year": 2023,
-          "a_end_year": 2016,
-          "mean_years": 6.59448505279794,
-          "followup_years": 7,
-          "converted_athletes": 29
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_EYOF_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.152272609489389,
-          "followup_years": 7,
-          "converted_athletes": 14
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.798582828911993,
-          "followup_years": 6,
-          "converted_athletes": 9
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.76055634270382,
-          "followup_years": 6,
-          "converted_athletes": 8
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.581810128104713,
-          "followup_years": 6,
-          "converted_athletes": 7
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_EYOF_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.596834827393976,
-          "followup_years": 7,
-          "converted_athletes": 27
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.700571081769875,
-          "followup_years": 7,
-          "converted_athletes": 24
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.541606541606541,
-          "followup_years": 7,
-          "converted_athletes": 22
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.427020548352338,
-          "followup_years": 7,
-          "converted_athletes": 19
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_junior_WC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.187318103063211,
-          "followup_years": 6,
-          "converted_athletes": 186
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.713161279179281,
-          "followup_years": 5,
-          "converted_athletes": 141
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.479086513495861,
-          "followup_years": 5,
-          "converted_athletes": 127
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.293494504792477,
-          "followup_years": 5,
-          "converted_athletes": 108
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_junior_WC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.566113609451255,
-          "followup_years": 6,
-          "converted_athletes": 160
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.758768428131831,
-          "followup_years": 5,
-          "converted_athletes": 134
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.645360074003624,
-          "followup_years": 5,
-          "converted_athletes": 123
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.4636675658430525,
-          "followup_years": 5,
-          "converted_athletes": 109
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_junior_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.97203891727393,
-          "followup_years": 6,
-          "converted_athletes": 99
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.449644716770684,
-          "followup_years": 6,
-          "converted_athletes": 86
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.3465432147862915,
-          "followup_years": 6,
-          "converted_athletes": 79
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.150526503543777,
-          "followup_years": 6,
-          "converted_athletes": 68
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_junior_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2019,
-          "mean_years": 6.432641948305918,
-          "followup_years": 7,
-          "converted_athletes": 97
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.812268945835816,
-          "followup_years": 6,
-          "converted_athletes": 89
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.515991974633787,
-          "followup_years": 6,
-          "converted_athletes": 83
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.421096738120932,
-          "followup_years": 6,
-          "converted_athletes": 67
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2000,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_U23_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.733156738331383,
-          "followup_years": 5,
-          "converted_athletes": 88
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.262811693600827,
-          "followup_years": 5,
-          "converted_athletes": 75
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.012152065283272,
-          "followup_years": 5,
-          "converted_athletes": 71
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.0042976448241445,
-          "followup_years": 5,
-          "converted_athletes": 63
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2003,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "women_U23_EC_cohort_conversion.html": {
-      "windows": {
-        "Part": {
-          "b_end_year": 2026,
-          "a_end_year": 2020,
-          "mean_years": 5.174159405509125,
-          "followup_years": 6,
-          "converted_athletes": 96
-        },
-        "T7": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.70077838869494,
-          "followup_years": 5,
-          "converted_athletes": 79
-        },
-        "T5": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.555589058891299,
-          "followup_years": 5,
-          "converted_athletes": 76
-        },
-        "T3": {
-          "b_end_year": 2026,
-          "a_end_year": 2021,
-          "mean_years": 4.118392906663714,
-          "followup_years": 5,
-          "converted_athletes": 66
-        }
-      }
+      "population": "raw",
+      "strict_a_before_b": true,
+      "a_start_year": 2003,
+      "a_end_year": 2026,
+      "b_end_year": 2026
     },
     "men_cadet_WC_flowdiagram_origination.html": {
       "windows": {},

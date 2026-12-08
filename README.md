@@ -8,7 +8,10 @@
 
 De rekenregels staan in [conversion.py](conversion.py), de grafieken in
 [dashboard.py](dashboard.py). Zie [METHODOLOGIE.md](METHODOLOGIE.md) voor de
-eerste kwalificerende prestaties, observatietermijnen en historische leeftijdsfilters.
+eerste kwalificerende prestaties en de selectie per grafiektype. De drie tabbladen
+met staafgrafieken tonen ruwe data zonder leeftijds- of conversietijdfilter,
+met A strikt vóór B. De flowdiagrammen behouden hun observatietermijnen en
+historische leeftijdsfilters.
 Het lokale notebook importeert dezelfde functies.
 
 Alle 54 grafieken opnieuw maken vanuit de lokale Podium-export:

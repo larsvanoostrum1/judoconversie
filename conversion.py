@@ -178,12 +178,22 @@ def conversion_window(a_rows, b_rows, a_end_year=None, b_end_year=None):
 
 
 def conversion_series(data, events_a, events_b, a_rank=99, b_rank=3,
-                      start=None, a_end=None, b_start=None, b_end=None):
+                      start=None, a_end=None, b_start=None, b_end=None, raw=False):
+    """Bij raw blijven alle waargenomen cohorten over; het tijdsvenster is dan None."""
     # Kies eerste A ook VOOR de gevraagde start, zodat terugkerende judoka's
     # niet alsnog als nieuwe instroom in een later jaar worden geteld.
-    a = first_results(event_rows(data, events_a, a_rank))
+    a = first_results(event_rows(data, events_a, a_rank, coverage=not raw))
     a = a if start is None else a[a['Year_num'].ge(start)]
     b = event_rows(data, events_b, b_rank, start=b_start, end=b_end, coverage=False)
+    if raw:
+        # Ruwe waarnemingen: ook recente cohorten en reeksen zonder conversies.
+        # Alleen expliciete periodegrenzen gelden; geen berekende wachttijd.
+        cutoff = a_end if a_end is not None else b_end
+        if cutoff is not None:
+            a = a[a['Year_num'].le(cutoff)]
+        pairs = first_pairs(a, b)
+        pairs.attrs['population'] = 'raw'
+        return pairs, None
     window = conversion_window(a, b, a_end, b_end)
     pairs = first_pairs(a, b)
     if window.a_end_year is None:
@@ -217,9 +227,12 @@ def origin_eligible(data, events, rank=99, start=None, min_birth_year=None):
 
 
 def origin_series(data, events_a, events_b, a_rank=99, b_rank=3,
-                  a_start=None, a_end=None, b_start=None, b_end=None, min_birth_year=None):
-    eligible = origin_eligible(data, events_a, a_rank, a_start, min_birth_year)
-    a = first_results(event_rows(eligible, events_a, a_rank, start=a_start, end=a_end))
+                  a_start=None, a_end=None, b_start=None, b_end=None, min_birth_year=None,
+                  raw=False):
+    """Bij raw tellen alle leeftijden en alle beschikbare A-uitslagen mee."""
+    eligible = data if raw else origin_eligible(data, events_a, a_rank, a_start, min_birth_year)
+    a = first_results(event_rows(eligible, events_a, a_rank, start=a_start, end=a_end,
+                                 coverage=not raw))
     b = event_rows(eligible, events_b, b_rank, start=b_start, end=b_end, coverage=False)
     # Met A: eerste latere B; zonder zo'n paar blijft eerste B in de noemer.
     pairs = first_pairs(a, b)

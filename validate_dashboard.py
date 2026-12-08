@@ -2,7 +2,6 @@
 
 import argparse
 import base64
-from dataclasses import asdict
 import hashlib
 import json
 import math
@@ -14,7 +13,7 @@ import pandas as pd
 
 from conversion import (
     COVERAGE, SENIOR_EVENTS, conversion_series, event_rows, first_results,
-    origin_eligible, origin_thresholds, prepare_results,
+    origin_eligible, origin_series, origin_thresholds, prepare_results,
 )
 
 
@@ -48,6 +47,11 @@ def validate_exports(directory):
         traces, layout = read_plot(path)
         metadata = layout.get('meta', {})
         assert metadata, f'Ontbrekende rekenmetadata: {path.name}'
+        if any(trace['type'] == 'bar' for trace in traces):
+            assert metadata.get('population') == 'raw', path.name
+            assert metadata.get('strict_a_before_b') is True, path.name
+            assert 'windows' not in metadata, path.name
+            assert 'birth_year_thresholds' not in metadata, path.name
         for w in metadata.get('windows', {}).values():
             if w['mean_years'] is None:
                 assert w['a_end_year'] is None
@@ -69,12 +73,14 @@ def validate_source(df):
         data = prepare_results(df, gender)
         for event in COVERAGE:
             for a_rank, b_rank in [(99, 3), (7, 3), (5, 3), (3, 3), (3, 7), (3, 5), (3, 99)]:
-                pairs, window = conversion_series(
-                    data, [event], SENIOR_EVENTS, a_rank, b_rank, b_end=2026)
+                pairs, _ = conversion_series(
+                    data, [event], SENIOR_EVENTS, a_rank, b_rank, b_end=2026, raw=True)
                 assert pairs['Athlete'].is_unique
+                first_a = first_results(event_rows(
+                    data, [event], a_rank, end=2026, coverage=False)).set_index('Athlete')
+                assert set(pairs['Athlete']) == set(first_a.index)
                 if not pairs.empty:
-                    assert pairs['A_Year_num'].le(window.a_end_year).all()
-                    first_a = first_results(event_rows(data, [event], a_rank)).set_index('Athlete')
+                    assert pairs['A_Year_num'].le(2026).all()
                     dates = pairs.set_index('Athlete')['A_Event_Date']
                     assert dates.eq(first_a.loc[dates.index, 'Event_Date']).all()
                     converted = pairs.dropna(subset=['B_Event_Date'])
@@ -85,11 +91,33 @@ def validate_source(df):
                     candidates = candidates[candidates['Event_Date'].gt(candidates['A_Event_Date'])]
                     expected = candidates.groupby('Athlete')['Event_Date'].min()
                     actual = converted.set_index('Athlete')['B_Event_Date']
+                    assert set(actual.index) == set(expected.index)
                     assert actual.eq(expected.reindex(actual.index)).all()
                 checks.append({'gender': gender, 'event_a': event, 'a_rank': a_rank, 'b_rank': b_rank,
                                'athletes_in_denominator': len(pairs),
                                'conversions': int(pairs['B_Event_Date'].notna().sum()),
-                               'window': asdict(window), 'status': 'geslaagd'})
+                               'population': 'raw', 'direction': 'conversion', 'status': 'geslaagd'})
+            b = event_rows(data, SENIOR_EVENTS, 3, start=2016, coverage=False)
+            expected_b = first_results(b).set_index('Athlete')
+            for a_rank in [99, 7, 5, 3]:
+                base = origin_series(data, [event], SENIOR_EVENTS, a_rank=a_rank,
+                                     b_start=2016, raw=True)
+                assert base['Athlete'].is_unique
+                # Leeftijd en ontbrekende geboortegegevens beperken de noemer niet.
+                assert set(base['Athlete']) == set(expected_b.index)
+                a = first_results(event_rows(data, [event], a_rank, coverage=False))
+                candidates = b.merge(a[['Athlete', 'Event_Date']].rename(
+                    columns={'Event_Date': 'A_Event_Date'}), on='Athlete')
+                candidates = candidates[candidates['Event_Date'].gt(candidates['A_Event_Date'])]
+                expected = candidates.groupby('Athlete')['Event_Date'].min()
+                achieved = base.dropna(subset=['A_Event_Date']).set_index('Athlete')
+                assert set(achieved.index) == set(expected.index)
+                assert achieved['Event_Date'].eq(expected.reindex(achieved.index)).all()
+                assert achieved['Event_Date'].gt(achieved['A_Event_Date']).all()
+                checks.append({'gender': gender, 'event_a': event, 'a_rank': a_rank, 'b_rank': 3,
+                               'athletes_in_denominator': len(base),
+                               'with_prior_a': len(achieved), 'population': 'raw',
+                               'direction': 'origination', 'status': 'geslaagd'})
             eligible = origin_eligible(data, [event])
             limit = origin_thresholds(data, [event])[gender]
             assert eligible['Birth_Lower'].notna().all()
@@ -106,7 +134,7 @@ def main():
     directory = Path(args.output)
     df = pd.read_csv(source, low_memory=False)
     report = {
-        'rule_version': '2026-12-07',
+        'rule_version': '2026-12-08',
         'source': {'file': source.name, 'sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
                    'rows': len(df), 'columns': len(df.columns)},
         'scope': 'Rekenregels en exportconsistentie; geen volledige audit van uitslagdekking of identiteit',
