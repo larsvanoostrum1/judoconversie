@@ -179,14 +179,42 @@ class RawBarChartTests(unittest.TestCase):
         self.assertTrue(base.loc[['Ouder', 'Onbekend'], 'Event_Date'].gt(
             base.loc[['Ouder', 'Onbekend'], 'A_Event_Date']).all())
 
+    def test_raw_origin_counts_every_b_edition_and_checks_a_for_each(self):
+        data = prepare_results(pd.DataFrame([
+            result('X', '2016-05-01', B),
+            result('X', '2016-05-01', B),  # dubbele bronrij
+            result('X', '2017-05-01', B),
+            result('X', '2018-05-01', A),
+            result('X', '2018-05-01', B),  # dezelfde dag is geen herkomst
+            result('X', '2019-05-01', B),
+            result('X', '2019-08-01', 'Olympic Games'),
+            result('X', '2020-05-01', B),
+            result('Geen A', '2016-05-01', B, dob=None),
+            result('Geen A', '2020-05-01', B, dob=None),
+        ]))
+        events_b = [B, 'Olympic Games']
+        base = origin_series(data, [A], events_b, b_start=2016, raw=True)
+        self.assertEqual(len(base), 8)
+        self.assertFalse(base.duplicated(['Athlete', 'Year_num', 'Comp.SetDetail']).any())
+        self.assertEqual(base.groupby('Year_num').size().to_dict(),
+                         {2016: 2, 2017: 1, 2018: 1, 2019: 2, 2020: 2})
+        self.assertEqual(base.A_Event_Date.notna().sum(), 3)
+        self.assertTrue(base.loc[base.Year_num.le(2018), 'A_Event_Date'].isna().all())
+        self.assertTrue(base.loc[base.Person.eq('Geen A'), 'A_Event_Date'].isna().all())
+        gold = origin_series(data, [A], events_b, a_rank=1, b_start=2016, raw=True)
+        self.assertEqual(set(gold.Source_Row), set(base.Source_Row))
+        self.assertTrue(gold.A_Event_Date.isna().all())
+
     @patch('plotly.graph_objects.Figure.show')
     def test_all_three_chart_functions_use_raw_populations(self, _show):
         event = 'European Judo Championships Cadets'
         df = pd.DataFrame([
+            result('Onbekend', '2025-05-02', B, dob=None),
             result('Onbekend', '2026-05-01', event, dob=None),
             result('Onbekend', '2026-05-02', B, dob=None),
             result('Geen conversie', '2026-05-01', event, dob=None),
             result('Ouder zonder A', '2026-05-02', B, dob='01-Jan-1970'),
+            result('Ouder zonder A', '2025-05-02', B, dob='01-Jan-1970'),
         ])
         forward, forward_table = plot_forward_conversion_bar_chart(
             df, cadet_events=[event], start_year=2000)
@@ -199,8 +227,14 @@ class RawBarChartTests(unittest.TestCase):
             self.assertEqual(table.T3_Conv.sum(), 1)
             self.assertEqual(fig.layout.meta['population'], 'raw')
             self.assertNotIn('windows', fig.layout.meta)
-        self.assertEqual(origin_table.U18_Comb_Part_Total.sum(), 2)
+        self.assertEqual(origin_table.U18_Comb_Part_Total.sum(), 4)
         self.assertEqual(origin_table.U18_Comb_Part_Count.sum(), 1)
+        per_year = origin_table.set_index('Year')
+        self.assertEqual(per_year.loc[2025, 'U18_Comb_Part_Total'], 2)
+        self.assertEqual(per_year.loc[2025, 'U18_Comb_Part_Count'], 0)
+        self.assertEqual(per_year.loc[2026, 'U18_Comb_Part_Total'], 2)
+        self.assertEqual(per_year.loc[2026, 'U18_Comb_Part_Count'], 1)
+        self.assertEqual(origin.layout.meta['counting_unit'], 'athlete_per_b_edition')
         self.assertNotIn('birth_year_thresholds', origin.layout.meta)
 
 

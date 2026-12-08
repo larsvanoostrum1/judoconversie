@@ -229,11 +229,26 @@ def origin_eligible(data, events, rank=99, start=None, min_birth_year=None):
 def origin_series(data, events_a, events_b, a_rank=99, b_rank=3,
                   a_start=None, a_end=None, b_start=None, b_end=None, min_birth_year=None,
                   raw=False):
-    """Bij raw tellen alle leeftijden en alle beschikbare A-uitslagen mee."""
+    """Bij raw telt iedere judoka per B-editie, met alleen strikt eerdere A."""
     eligible = data if raw else origin_eligible(data, events_a, a_rank, a_start, min_birth_year)
     a = first_results(event_rows(eligible, events_a, a_rank, start=a_start, end=a_end,
                                  coverage=not raw))
     b = event_rows(eligible, events_b, b_rank, start=b_start, end=b_end, coverage=False)
+    if raw:
+        # Een terugkerende medaillewinnaar telt bij iedere B-editie opnieuw.
+        # Dubbele bronrijen tellen binnen hetzelfde toernooi en jaar eenmaal.
+        base = (b.dropna(subset=['Event_Date'])
+                .sort_values(['Event_Date', 'Source_Row'], kind='stable')
+                .drop_duplicates(['Athlete', 'Year_num', 'Comp.SetDetail']).copy())
+        a_columns = ['Event_Date', 'Year_num', 'Rank_num']
+        base = base.merge(a[['Athlete', *a_columns]].rename(
+            columns={column: f'A_{column}' for column in a_columns}),
+            on='Athlete', how='left', validate='many_to_one')
+        prior = base['A_Event_Date'].lt(base['Event_Date'])
+        for column in a_columns:
+            base[f'A_{column}'] = base[f'A_{column}'].where(prior)
+        base['Conversion_Time'] = (base['Event_Date'] - base['A_Event_Date']).dt.days / YEAR_DAYS
+        return base
     # Met A: eerste latere B; zonder zo'n paar blijft eerste B in de noemer.
     pairs = first_pairs(a, b)
     paired = pairs.dropna(subset=['B_Event_Date'])

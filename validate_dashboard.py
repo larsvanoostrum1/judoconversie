@@ -52,6 +52,12 @@ def validate_exports(directory):
             assert metadata.get('strict_a_before_b') is True, path.name
             assert 'windows' not in metadata, path.name
             assert 'birth_year_thresholds' not in metadata, path.name
+            if path.stem.endswith('_origination'):
+                assert metadata.get('counting_unit') == 'athlete_per_b_edition', path.name
+                totals = [row[1] for row in traces[0]['customdata']]
+                for trace in traces:
+                    assert trace['x'] == traces[0]['x'], path.name
+                    assert [row[1] for row in trace['customdata']] == totals, path.name
         for w in metadata.get('windows', {}).values():
             if w['mean_years'] is None:
                 assert w['a_end_year'] is None
@@ -98,24 +104,27 @@ def validate_source(df):
                                'conversions': int(pairs['B_Event_Date'].notna().sum()),
                                'population': 'raw', 'direction': 'conversion', 'status': 'geslaagd'})
             b = event_rows(data, SENIOR_EVENTS, 3, start=2016, coverage=False)
-            expected_b = first_results(b).set_index('Athlete')
+            edition_keys = ['Athlete', 'Year_num', 'Comp.SetDetail']
+            expected_b_dates = b.dropna(subset=['Event_Date']).groupby(edition_keys)['Event_Date'].min()
             for a_rank in [99, 7, 5, 3]:
                 base = origin_series(data, [event], SENIOR_EVENTS, a_rank=a_rank,
                                      b_start=2016, raw=True)
-                assert base['Athlete'].is_unique
+                assert not base.duplicated(edition_keys).any()
                 # Leeftijd en ontbrekende geboortegegevens beperken de noemer niet.
-                assert set(base['Athlete']) == set(expected_b.index)
-                a = first_results(event_rows(data, [event], a_rank, coverage=False))
-                candidates = b.merge(a[['Athlete', 'Event_Date']].rename(
-                    columns={'Event_Date': 'A_Event_Date'}), on='Athlete')
-                candidates = candidates[candidates['Event_Date'].gt(candidates['A_Event_Date'])]
-                expected = candidates.groupby('Athlete')['Event_Date'].min()
-                achieved = base.dropna(subset=['A_Event_Date']).set_index('Athlete')
-                assert set(achieved.index) == set(expected.index)
-                assert achieved['Event_Date'].eq(expected.reindex(achieved.index)).all()
+                actual_b = base.set_index(edition_keys)
+                assert set(actual_b.index) == set(expected_b_dates.index)
+                assert actual_b['Event_Date'].eq(expected_b_dates.reindex(actual_b.index)).all()
+                a_dates = event_rows(data, [event], a_rank, coverage=False).groupby('Athlete')['Event_Date'].min()
+                expected_a = base['Athlete'].map(a_dates)
+                prior = expected_a.lt(base['Event_Date'])
+                assert base['A_Event_Date'].notna().eq(prior).all()
+                assert base.loc[prior, 'A_Event_Date'].eq(expected_a[prior]).all()
+                achieved = base[prior]
                 assert achieved['Event_Date'].gt(achieved['A_Event_Date']).all()
                 checks.append({'gender': gender, 'event_a': event, 'a_rank': a_rank, 'b_rank': 3,
-                               'athletes_in_denominator': len(base),
+                               'athlete_editions_in_denominator': len(base),
+                               'unique_athletes': base['Athlete'].nunique(),
+                               'counting_unit': 'athlete_per_b_edition',
                                'with_prior_a': len(achieved), 'population': 'raw',
                                'direction': 'origination', 'status': 'geslaagd'})
             eligible = origin_eligible(data, [event])

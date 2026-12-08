@@ -185,7 +185,8 @@ def plot_european_youth_conversion_bar_chart(df, start_year=2016, gender='All',
                         f'{group}_{prefix}_Hover': '<br>'.join(entries) or 'Geen'})
         results.append(row)
     table = pd.DataFrame(results)
-    table.attrs.update(population='raw', strict_a_before_b=True, b_start_year=start_year)
+    table.attrs.update(population='raw', strict_a_before_b=True, b_start_year=start_year,
+                       counting_unit='athlete_per_b_edition')
     fig = go.Figure()
     for group, name, rgb in [('U18_Comb', 'U18', '255,102,0'), ('U21_Comb', 'U21', '0,55,138')]:
         for (prefix, _, tier), alpha in zip(TIERS, [0.35, 0.55, 0.75, 1]):
@@ -201,11 +202,11 @@ def plot_european_youth_conversion_bar_chart(df, start_year=2016, gender='All',
                                '%{customdata[2]}<extra></extra>'),
             ))
     decorate(fig, 'Herkomst van WK/OS-medaillewinnaars',
-             f'{selection_text(gender, european_only)}; per niveau eenmaal; eerste kwalificerende A → eerste strikt latere B-medaille<br>'
+             f'{selection_text(gender, european_only)}; eenmaal per judoka per B-editie; eerste kwalificerende A strikt vóór deze B-medaille<br>'
              f'U18: {event_name(u18)}<br>U21: {event_name(u21)}<br>'
-             'Ruwe data; alle leeftijden, inclusief onbekend; noemer per reeks', table.attrs)
+             'Ruwe data; alle leeftijden, inclusief onbekend; alle medaillewinnaars per editie', table.attrs)
     fig.update_layout(barmode='group', yaxis=dict(range=[0, 105], title='Herkomst (%)'),
-                      xaxis_title='Toernooi en jaar van de gekozen B-medaille', margin_t=220)
+                      xaxis_title='Toernooi en jaar van de B-medaille', margin_t=220)
     if len(fig.data) == 8:
         fig.update_layout(updatemenus=[dict(type='dropdown', x=0, y=-0.29,
             buttons=[dict(label='Alle niveaus', method='restyle', args=[{'visible': [True] * 8}])]

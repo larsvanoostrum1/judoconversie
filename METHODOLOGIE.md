@@ -1,12 +1,13 @@
 # Conversie en herkomst
 
-Regelversie: 8 december 2026. Eenheid: unieke individuele judoka per reeks.
+Regelversie: 8 december 2026. Eenheid bij conversie en flows: unieke individuele
+judoka per reeks. Eenheid bij ruwe herkomst: unieke judoka per B-toernooieditie.
 Een reeks betreft een combinatie van A-toernooien, B-toernooien, geslacht,
 regiofilter en prestatieniveaus. Uitslagen van teams tellen niet mee.
 
 ## Eerste kwalificerende prestaties
 
-Per prestatieniveau wordt eerst de **eerste kwalificerende A-prestatie** in de
+Bij conversie wordt per prestatieniveau eerst de **eerste kwalificerende A-prestatie** in de
 beschikbare historie vastgezet. Daarop volgt de **eerste kwalificerende
 B-prestatie met een strikt latere toernooidatum**. Een B-prestatie op dezelfde
 datum telt niet; een latere datum in hetzelfde kalenderjaar wel. Eerdere
@@ -21,11 +22,10 @@ per reeks, niet eenmaal over alle verschillende prestatieniveaus samen.
 
 Bij conversie krijgt een judoka precies één A-jaar per reeks. Een eerste
 A-prestatie vóór een gekozen startjaar wordt niet vervangen door een latere
-A-prestatie binnen de selectie. Bij herkomst blijft een
-B-judoka zonder voorafgaande kwalificerende A-prestatie in de noemer.
-Met een geldig A→B-paar wordt de eerste latere B gekozen; zonder zo'n paar
-wordt de eerste B opgenomen als herkomst zonder aangetoonde A-prestatie.
-Een judoka kan daardoor per prestatieniveau bij een ander B-jaar horen.
+A-prestatie binnen de selectie. Bij ruwe herkomst blijft iedere B-editie
+staan en wordt per prestatieniveau gecontroleerd of een kwalificerende A
+strikt vóór die B-prestatie is behaald. Een B-judoka zonder voorafgaande
+kwalificerende A-prestatie blijft in de noemer van die editie.
 
 De staafgrafieken tonen afzonderlijke reeksen met hun eigen noemer.
 Ontbreekt een noemer, dan ontbreekt ook het percentage; dit wordt niet als
@@ -38,19 +38,30 @@ medaille** tonen alle beschikbare waarnemingen binnen de gekozen toernooien,
 periode, geslacht en regio. Er geldt geen filter op leeftijd of geboortejaar,
 geen uitsluiting wegens onbekende leeftijd en geen berekende observatietermijn.
 Ook beschikbare uitslagen van vóór de hieronder beschreven dekkingsgrenzen
-tellen mee. De eerste kwalificerende A en de eerste strikt latere B blijven
-de gekozen prestaties; iedere judoka telt eenmaal per reeks.
+tellen mee. Bij conversie blijven de eerste kwalificerende A en de eerste
+strikt latere B de gekozen prestaties; iedere judoka telt eenmaal per reeks.
 
 Bij conversie lopen A en B tot en met het opgegeven eindjaar (in de exports
 2026). Recente A-cohorten blijven in de noemer, ook als zij nog geen B hebben.
 Zonder waargenomen conversies is het percentage 0% als de noemer positief is.
-Bij herkomst tellen alle B-medaillewinnaars binnen de selectie mee, ook zonder
-aangetoonde eerdere A-prestatie. De exports tonen B vanaf 2016.
+Bij herkomst tellen alle B-medaillewinnaars **per toernooieditie** binnen de
+selectie mee, ook zonder aangetoonde eerdere A-prestatie en ook na eerdere
+B-medailles. De exports tonen B vanaf 2016. Een editie is de combinatie van
+toernooitype en jaar; WK en OS in hetzelfde jaar zijn afzonderlijke edities.
+Dubbele bronrijen van dezelfde judoka binnen één editie tellen eenmaal.
+
+Iedere B-medaille wordt gekoppeld aan de eerste kwalificerende A-prestatie
+als die strikt eerder is behaald. Een A-prestatie op dezelfde datum of na
+die B-medaille telt voor deze editie niet als herkomst; bij een latere
+B-editie kan dezelfde A-prestatie wel meetellen. De noemer is voor alle
+A-niveaus en U18/U21-bronnencombinaties gelijk binnen dezelfde B-editie en
+hetzelfde geslacht en regiofilter. Een judoka kan in meerdere edities meetellen.
 
 Recente cohorten hebben minder tijd gehad om te converteren. Verschillen in
 historische uitslagdekking worden in deze ruwe staafgrafieken niet gecorrigeerd.
 De Plotly-metadata markeert deze grafieken met `population: raw` en
 `strict_a_before_b: true`; er zijn geen berekende leeftijds- of tijdsgrenzen.
+Bij ruwe herkomst staat daarnaast `counting_unit: athlete_per_b_edition`.
 
 ## Flowdiagrammen
 
